@@ -2013,3 +2013,27 @@ img, svg, video {
   line-height: 1.55;
   max-width: 46ch;
 }
+
+/* ---------- Mobile hero image visibility ---------- */
+@media (max-width: 760px) {
+  .hero__media {
+    max-width: 100%;
+  }
+
+  .hero__frame {
+    aspect-ratio: auto;
+    height: auto;
+    overflow: visible;
+    background: transparent;
+  }
+
+  .hero__frame img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: none;
+    object-fit: contain;
+    object-position: center;
+    border-radius: var(--radius-md);
+  }
+}
