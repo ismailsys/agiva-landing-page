@@ -267,9 +267,18 @@ document.addEventListener('DOMContentLoaded', () => {
         phone: values.phone,
         city: values.city,
         address: values.address,
+        status: 'Nouvelle',
         source: 'Meta Ads Landing Page',
         createdAt: new Date().toISOString()
       };
+
+      try {
+        const existing = JSON.parse(localStorage.getItem('agiva_orders_v1') || '[]');
+        existing.unshift(payload);
+        localStorage.setItem('agiva_orders_v1', JSON.stringify(existing));
+      } catch (err) {
+        console.warn('Stockage local indisponible :', err);
+      }
 
       if (CONFIG.orderEndpoint) {
         try {
