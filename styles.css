@@ -1410,7 +1410,7 @@ button, input, select, textarea {
 
 .order-summary__total strong {
   font-family: var(--font-serif);
-  font-size: 26px;
+  font-size: 23px;
   font-variant-numeric: tabular-nums;
 }
 
