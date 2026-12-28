@@ -1802,3 +1802,90 @@ button, input, select, textarea {
     gap: 2px;
   }
 }
+
+
+/* ---------- Refined Hero ---------- */
+.hero__price-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink-soft);
+}
+.hero__price {
+  font-family: var(--font-serif);
+  font-size: 34px;
+  line-height: 1;
+  color: var(--ink);
+}
+.hero__price-row s {
+  color: var(--ink-muted);
+  font-size: 15px;
+}
+.hero__frame {
+  aspect-ratio: 4 / 4.7;
+}
+.hero__frame img {
+  object-position: center 48%;
+}
+
+/* ---------- Offer selection card ---------- */
+.offer-option {
+  grid-template-columns: 76px minmax(0, 1fr) auto;
+  gap: 16px;
+  padding: 14px;
+}
+.offer-option__image {
+  display: block;
+  width: 76px;
+  height: 88px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 9px;
+  background: var(--bg-travertine);
+}
+.offer-option__details {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 3px;
+}
+.offer-option__eyebrow {
+  color: var(--gold);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .1em;
+}
+.offer-option__title {
+  font-size: 15px;
+  line-height: 1.25;
+}
+.offer-option__sub {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.4;
+}
+.offer-option__price {
+  white-space: nowrap;
+}
+@media (max-width: 760px) {
+  .offer-option {
+    grid-template-columns: 64px minmax(0, 1fr);
+    align-items: center;
+    gap: 12px;
+  }
+  .offer-option__image {
+    width: 64px;
+    height: 76px;
+  }
+  .offer-option__price {
+    grid-column: 2;
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    text-align: left;
+    margin-top: 4px;
+  }
+  .offer-option__price strong {
+    font-size: 18px;
+  }
+}
