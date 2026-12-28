@@ -1,6 +1,6 @@
-# Agiva Milk Protein Duo — Landing Page Meta Ads
+# AGIVA Milk Protein — Landing Page Meta Ads
 
-Landing page e-commerce mobile-first optimisée pour la vente du **Duo Agiva Milk Protein** (Spray Bi-Phase Conditioner 400 mL + Lait Nourrissant Pro Care 200 mL) en **paiement à la livraison (COD)** via Meta Ads (Facebook & Instagram).
+Landing page e-commerce mobile-first pour l’offre AGIVA Milk Protein (Spray Bi-Phase 400 mL + Lait capillaire 200 mL), proposée à **140 DH au lieu de 190 DH**, avec paiement à la livraison.
 
 ## Contenu du dépôt
 
@@ -18,15 +18,15 @@ Ouvrez l'objet `CONFIG` en haut de [`script.js`](./script.js) :
 const CONFIG = {
   currency: 'DH',
   whatsappNumber: '212600000000', // Format international sans '+'
-  metaPixelId: '',                // ID Meta Pixel (active PageView, ViewContent, InitiateCheckout, Contact, Purchase)
+  metaPixelId: '',                // ID du pixel Meta dédié à AGIVA
   orderEndpoint: '',              // URL webhook optionnelle (Google Sheets, Make, Zapier, API)
-  packs: { ... }                  // Prix et libellés des 3 offres
+  product: { ... }                // Offre unique à 140 DH
 };
 ```
 
-Pensez également à :
+Avant lancement, configurez le numéro WhatsApp, le pixel AGIVA et l’URL du webhook pour recevoir réellement les commandes. Pensez également à :
 1. Ajuster les prix affichés dans `index.html` s'ils changent dans `CONFIG.packs`.
-2. Remplacer les avis d'exemple de la section `#avis` par vos témoignages clients réels.
+2. Vérifier les conditions de livraison affichées et ajouter uniquement des témoignages clients authentiques.
 3. Mettre à jour les balises `og:image` avec l'URL absolue de votre domaine une fois publié.
 
 ## Déploiement GitHub Pages
