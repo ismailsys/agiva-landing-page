@@ -1958,3 +1958,29 @@ html, body {
 img, svg, video {
   max-width: 100%;
 }
+
+/* ---------- Retail price typography ---------- */
+.hero__price,
+.product-intro__offer strong,
+.offer-option__price strong,
+.order-summary__total strong,
+.hero-products__footer strong,
+.duo-total-bar__value,
+.price-current {
+  font-family: var(--font-sans);
+  font-weight: 800;
+  letter-spacing: -0.045em;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
+.hero__price {
+  font-size: 36px;
+}
+
+.product-intro__offer strong {
+  font-size: 30px;
+}
+
+.order-summary__total strong {
+  font-size: 26px;
+}
