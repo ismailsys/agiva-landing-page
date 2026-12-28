@@ -408,30 +408,10 @@
 
                 <div class="form-field form-field--full">
                   <label for="customer-city">Ville *</label>
-                  <select id="customer-city" name="city" required>
-                    <option value="">Choisissez votre ville</option>
-                    <option value="Casablanca">Casablanca</option>
-                    <option value="Rabat">Rabat</option>
-                    <option value="Marrakech">Marrakech</option>
-                    <option value="Tanger">Tanger</option>
-                    <option value="Fès">Fès</option>
-                    <option value="Agadir">Agadir</option>
-                    <option value="Meknès">Meknès</option>
-                    <option value="Oujda">Oujda</option>
-                    <option value="Kénitra">Kénitra</option>
-                    <option value="Tétouan">Tétouan</option>
-                    <option value="Salé">Salé</option>
-                    <option value="Autre ville">Autre ville</option>
-                  </select>
+                  <input type="text" id="customer-city" name="city" placeholder="Ex : Casablanca, Mohammedia..." autocomplete="address-level2" required />
                   <span class="field-error" id="customer-city-error"></span>
                 </div>
-
-                <div class="form-field form-field--full">
-                  <label for="customer-address">Adresse ou quartier *</label>
-                  <input type="text" id="customer-address" name="address" placeholder="Ex : Maârif, Rue d’Alger, Appt 4" autocomplete="street-address" required />
-                  <span class="field-error" id="customer-address-error"></span>
-                </div>
-              </div>
+</div>
 
               <div class="order-summary" aria-live="polite">
                 <div class="order-summary__row">
