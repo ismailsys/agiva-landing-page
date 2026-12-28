@@ -1,0 +1,9 @@
+{
+  "name": "agiva-landing-page",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Agiva Milk Protein Duo static landing page",
+  "scripts": {
+    "build": "echo \"Static site ready — no build step required.\""
+  }
+}
