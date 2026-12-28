@@ -78,72 +78,67 @@
   </header>
 
   <main>
-    <!-- Hero Section -->
+    <!-- Unified Hero + Product Offer -->
     <section class="hero" id="top">
-      <div class="container hero__grid">
-        <div class="hero__content">
-          <p class="eyebrow">AGIVA MILK PROTEIN • SOIN CAPILLAIRE</p>
-          <h1 class="hero__title">
-            Le soin complet pour des cheveux <em>doux, nourris et brillants</em>.
-          </h1>
-          <p class="hero__desc">
-            Deux gestes complémentaires : un spray bi-phase pour faciliter le démêlage et un lait capillaire pour nourrir, adoucir et discipliner les cheveux secs ou abîmés. Pour des longueurs souples et brillantes au quotidien.
-          </p>
-
-          <div class="hero__price-row" aria-label="Prix de l’offre AGIVA">
-            <span class="price-current">140&nbsp;DH</span>
-            <span class="price-old">190&nbsp;DH</span>
-            <span class="price-meta">Économisez 50 DH</span>
+      <div class="container">
+        <div class="hero__grid">
+          <div class="hero__content">
+            <p class="eyebrow">AGIVA MILK PROTEIN • SOIN CAPILLAIRE</p>
+            <h1 class="hero__title">
+              Le soin complet pour des cheveux <em>doux, nourris et brillants</em>.
+            </h1>
+            <p class="hero__desc">
+              Deux gestes complémentaires : un spray bi-phase pour faciliter le démêlage et un lait capillaire pour nourrir, adoucir et discipliner les cheveux secs ou abîmés. Pour des longueurs souples et brillantes au quotidien.
+            </p>
+            <div class="hero__price-row" aria-label="Prix de l’offre AGIVA">
+              <span class="price-current">140&nbsp;DH</span>
+              <span class="price-old">190&nbsp;DH</span>
+              <span class="price-meta">Économisez 50 DH</span>
+            </div>
+            <div class="hero__actions">
+              <a href="#commander" class="btn btn--primary" id="hero-cta-btn">
+                Commander — 140&nbsp;DH
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14" /><path d="m12 5 7 7-7 7" />
+                </svg>
+              </a>
+              <a href="#duo" class="btn btn--ghost" id="hero-details-btn">Découvrir le duo</a>
+            </div>
+            <ul class="hero__assurances">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>Paiement à la réception</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>Livraison gratuite 24–48h</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>Soin aux protéines de lait</li>
+            </ul>
           </div>
-
-          <div class="hero__actions">
-            <a href="#commander" class="btn btn--primary" id="hero-cta-btn">
-              Commander — 140&nbsp;DH
-              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M5 12h14" />
-                <path d="m12 5 7 7-7 7" />
-              </svg>
-            </a>
-            <a href="#duo" class="btn btn--ghost" id="hero-details-btn">
-              Découvrir le soin
-            </a>
+          <div class="hero__media">
+            <div class="hero__frame">
+              <img src="assets/hero-duo.jpg" alt="Duo AGIVA Milk Protein : spray bi-phase 400 mL et lait capillaire 200 mL" width="864" height="1152" fetchpriority="high" />
+            </div>
+            <div class="hero__caption">
+              <span><strong>Le rituel :</strong> Spray + Lait capillaire</span>
+              <span>Sans rinçage • Usage quotidien</span>
+            </div>
           </div>
-
-          <ul class="hero__assurances">
-            <li>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M20 6 9 17l-5-5" />
-              </svg>
-              Paiement à la réception
-            </li>
-            <li>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M20 6 9 17l-5-5" />
-              </svg>
-              Livraison gratuite 24–48h
-            </li>
-            <li>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M20 6 9 17l-5-5" />
-              </svg>
-              Soin aux protéines de lait
-            </li>
-          </ul>
         </div>
 
-        <div class="hero__media">
-          <div class="hero__frame">
-            <img
-              src="assets/hero-duo.jpg"
-              alt="AGIVA Milk Protein Milk Protein : Spray Bi-Phase Conditioner 400 mL et Lait Nourrissant Pro Care Hair Milk 200 mL"
-              width="864"
-              height="1152"
-              fetchpriority="high"
-            />
-          </div>
-          <div class="hero__caption">
-            <span><strong>Le rituel :</strong> Spray + Lait capillaire</span>
-            <span>Sans rinçage • Usage quotidien</span>
+        <div class="hero-products" id="duo" aria-label="Composition de l’offre AGIVA Milk Protein">
+          <article class="hero-product">
+            <span class="hero-product__eyebrow">01 • SPRAY BI-PHASE</span>
+            <div class="hero-product__heading">
+              <h2>Milk Protein Spray</h2><span>400 mL</span>
+            </div>
+            <p>Aide à démêler les cheveux et à leur apporter douceur et souplesse, sans rinçage.</p>
+          </article>
+          <article class="hero-product">
+            <span class="hero-product__eyebrow">02 • LAIT CAPILLAIRE</span>
+            <div class="hero-product__heading">
+              <h2>Pro Care Hair Milk</h2><span>200 mL</span>
+            </div>
+            <p>Aide à nourrir les longueurs sèches, à réduire les frisottis et à laisser les cheveux doux au toucher.</p>
+          </article>
+          <div class="hero-products__footer">
+            <span>Les deux soins réunis dans une seule offre</span>
+            <strong>140 DH <s>190 DH</s></strong>
           </div>
         </div>
       </div>
