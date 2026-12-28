@@ -1984,3 +1984,32 @@ img, svg, video {
 .order-summary__total strong {
   font-size: 26px;
 }
+
+/* ---------- Elegant benefit presentation ---------- */
+.benefit-rows {
+  margin-top: 30px;
+  border-top: 1px solid var(--border);
+}
+.benefit-row {
+  align-items: center;
+  gap: 18px;
+  padding: 19px 0;
+}
+.benefit-row__icon {
+  width: 46px;
+  height: 46px;
+  margin: 0;
+  background: rgba(255,255,255,.68);
+  border-color: var(--gold-line);
+}
+.benefit-row h3 {
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: -.01em;
+  margin: 0 0 4px;
+}
+.benefit-row p {
+  font-size: 14px;
+  line-height: 1.55;
+  max-width: 46ch;
+}
