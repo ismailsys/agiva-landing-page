@@ -5,7 +5,7 @@
 const CONFIG = {
   currency: 'DH',
   whatsappNumber: '212600000000', // Format international sans '+' (ex: 212612345678)
-  metaPixelId: '',                // Renseignez votre ID Meta Pixel (ex: '123456789012345')
+  metaPixelId: '1640671104165646', // Renseignez votre ID Meta Pixel (ex: '123456789012345')
   orderEndpoint: '',              // Optionnel : URL webhook (Google Sheets, Make, Zapier, API)
   packs: {
     duo1: {
