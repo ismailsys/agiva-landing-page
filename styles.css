@@ -1889,3 +1889,72 @@ button, input, select, textarea {
     font-size: 18px;
   }
 }
+
+
+/* ---------- Mobile corrections: order image and responsive safety ---------- */
+@media (max-width: 760px) {
+  .order-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+
+  .order-aside {
+    display: block;
+    position: static;
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+  }
+
+  .order-aside__card {
+    display: block;
+    width: 100%;
+  }
+
+  .order-aside__img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 360px;
+    aspect-ratio: 4 / 5;
+    object-fit: contain;
+    background: var(--bg-surface);
+  }
+
+  .order-aside__body {
+    padding: 16px;
+  }
+
+  .order-panel {
+    min-width: 0;
+    width: 100%;
+  }
+
+  .order-summary__row,
+  .order-summary__total {
+    gap: 12px;
+  }
+
+  .order-summary__row > *,
+  .order-summary__total > * {
+    min-width: 0;
+  }
+
+  .faq-trigger {
+    gap: 12px;
+    font-size: 19px;
+  }
+
+  .footer-links {
+    gap: 14px 20px;
+  }
+}
+
+html, body {
+  max-width: 100%;
+}
+
+img, svg, video {
+  max-width: 100%;
+}
