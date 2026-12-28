@@ -500,6 +500,82 @@ button, input, select, textarea {
   font-weight: 600;
 }
 
+
+/* ---------- Unified Hero Product Cards ---------- */
+.hero-products {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: clamp(34px, 4vw, 52px);
+  padding-top: 26px;
+  border-top: 1px solid var(--border);
+  scroll-margin-top: 110px;
+}
+.hero-product {
+  padding: 22px 24px;
+  background: rgba(255, 255, 255, 0.58);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+}
+.hero-product__eyebrow {
+  color: var(--gold);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+}
+.hero-product__heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 8px 0;
+}
+.hero-product__heading h2 {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: clamp(22px, 2.4vw, 27px);
+  font-weight: 600;
+  color: var(--ink);
+}
+.hero-product__heading span {
+  flex-shrink: 0;
+  color: var(--ink-muted);
+  font-size: 13px;
+  font-weight: 600;
+}
+.hero-product p {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 14px;
+  line-height: 1.6;
+}
+.hero-products__footer {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 4px 2px 0;
+  color: var(--ink-soft);
+  font-size: 13px;
+}
+.hero-products__footer strong {
+  color: var(--ink);
+  font-size: 18px;
+  white-space: nowrap;
+}
+.hero-products__footer s {
+  margin-left: 6px;
+  color: var(--ink-muted);
+  font-size: 14px;
+  font-weight: 400;
+}
+@media (max-width: 760px) {
+  .hero-products { grid-template-columns: minmax(0, 1fr); gap: 12px; margin-top: 28px; }
+  .hero-product { padding: 18px 20px; }
+  .hero-products__footer { align-items: flex-start; flex-direction: column; gap: 6px; }
+}
+
 /* ---------- Trust Strip ---------- */
 .trust-strip {
   background: var(--bg-silk);
