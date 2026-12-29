@@ -1,0 +1,20 @@
+/* Arabic page direction and typography */
+html[dir="rtl"], html[dir="rtl"] body { direction: rtl; text-align: right; }
+html[dir="rtl"] body, html[dir="rtl"] button, html[dir="rtl"] input { font-family: 'Noto Sans Arabic', var(--font-sans), sans-serif; }
+html[dir="rtl"] .hero__title, html[dir="rtl"] .section-title, html[dir="rtl"] .order-panel__head h3, html[dir="rtl"] .faq-trigger, html[dir="rtl"] .benefit-row h3 { font-family: 'Noto Sans Arabic', sans-serif; }
+html[dir="rtl"] em { font-style: normal; }
+html[dir="rtl"] .site-header__inner, html[dir="rtl"] .hero__grid, html[dir="rtl"] .split, html[dir="rtl"] .order-grid { direction: rtl; }
+html[dir="rtl"] .hero__actions, html[dir="rtl"] .product-intro__offer, html[dir="rtl"] .footer-links { direction: rtl; }
+html[dir="rtl"] .benefit-row { direction: rtl; }
+html[dir="rtl"] .order-summary__row, html[dir="rtl"] .order-summary__total { direction: rtl; }
+html[dir="rtl"] .offer-option__price { text-align: left; }
+html[dir="rtl"] .offer-option__details { align-items: flex-start; }
+html[dir="rtl"] .faq-trigger { text-align: right; }
+html[dir="rtl"] .order-confirmation__details { text-align: right; }
+html[dir="rtl"] .announcement__inner { direction: rtl; }
+html[dir="rtl"] .mobile-sticky { direction: rtl; }
+html[dir="rtl"] .mobile-sticky__info { text-align: right; }
+html[dir="rtl"] .form-field input { text-align: right; }
+html[dir="rtl"] .form-field input[type="tel"] { direction: ltr; text-align: right; }
+html[dir="rtl"] .order-footnote { text-align: center; }
+@media (max-width: 760px) { html[dir="rtl"] .nav.is-open { align-items: flex-start; } }
