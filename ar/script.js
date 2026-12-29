@@ -6,6 +6,13 @@ const CONFIG={currency:'DH',whatsappNumber:'',metaPixelId:'1640671104165646',ord
 function initMetaPixel(){if(!CONFIG.metaPixelId)return;!(function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=true;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=true;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)})(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');window.fbq('init',CONFIG.metaPixelId);window.fbq('track','PageView');window.fbq('track','ViewContent',{content_name:CONFIG.product.label,content_type:'product',value:CONFIG.product.price,currency:'MAD'});}
 function trackMetaEvent(n,p){if(typeof window.fbq==='function')window.fbq('track',n,p||{});}
 function formatPrice(n){return `${n} ${CONFIG.currency}`;}
+// Always open the Arabic landing page at the hero, never at the order form.
+if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+window.addEventListener('pageshow', () => {
+  if (window.location.hash) history.replaceState(null, '', window.location.pathname + window.location.search);
+  window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
+}, { once: true });
+
 document.addEventListener('DOMContentLoaded',()=>{
  initMetaPixel();
  const toggle=document.getElementById('nav-toggle'),nav=document.getElementById('main-nav');
