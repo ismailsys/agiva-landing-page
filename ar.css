@@ -43,3 +43,64 @@ html[dir="rtl"] .order-footnote { text-align: center; }
     width: 100%;
   }
 }
+
+/* Fix RTL mobile horizontal displacement */
+@media (max-width: 760px) {
+  html[dir="rtl"] {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+
+  html[dir="rtl"] body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+
+  html[dir="rtl"] .announcement,
+  html[dir="rtl"] .site-header,
+  html[dir="rtl"] main,
+  html[dir="rtl"] .hero,
+  html[dir="rtl"] .section,
+  html[dir="rtl"] .site-footer {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+  }
+
+  html[dir="rtl"] .container {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  html[dir="rtl"] .hero__grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    width: 100%;
+    min-width: 0;
+  }
+
+  html[dir="rtl"] .hero__grid > *,
+  html[dir="rtl"] .hero__media,
+  html[dir="rtl"] .hero__content,
+  html[dir="rtl"] .product-intro__grid,
+  html[dir="rtl"] .order-grid,
+  html[dir="rtl"] .split {
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  html[dir="rtl"] .hero__media {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  html[dir="rtl"] img {
+    max-width: 100%;
+  }
+}
