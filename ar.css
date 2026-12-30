@@ -18,3 +18,28 @@ html[dir="rtl"] .form-field input { text-align: right; }
 html[dir="rtl"] .form-field input[type="tel"] { direction: ltr; text-align: right; }
 html[dir="rtl"] .order-footnote { text-align: center; }
 @media (max-width: 760px) { html[dir="rtl"] .nav.is-open { align-items: flex-start; } }
+
+/* Mobile layout: reduce excessive side gutters on the Arabic page */
+@media (max-width: 760px) {
+  html[dir="rtl"] .container {
+    width: 100%;
+    max-width: 100%;
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  html[dir="rtl"] .hero,
+  html[dir="rtl"] .section,
+  html[dir="rtl"] .announcement,
+  html[dir="rtl"] .site-header {
+    max-width: 100%;
+  }
+
+  html[dir="rtl"] .hero__grid,
+  html[dir="rtl"] .product-intro__grid,
+  html[dir="rtl"] .order-grid,
+  html[dir="rtl"] .split {
+    min-width: 0;
+    width: 100%;
+  }
+}
