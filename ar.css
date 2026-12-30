@@ -104,3 +104,47 @@ html[dir="rtl"] .order-footnote { text-align: center; }
     max-width: 100%;
   }
 }
+
+/* Keep the document scroll origin LTR; apply RTL only to page content.
+   This prevents Chromium mobile from opening the RTL document at a shifted horizontal position. */
+html[dir="rtl"] {
+  direction: ltr !important;
+  text-align: right;
+}
+
+html[dir="rtl"] body {
+  direction: ltr !important;
+  text-align: right;
+}
+
+html[dir="rtl"] .container,
+html[dir="rtl"] .announcement__inner,
+html[dir="rtl"] .site-header__inner,
+html[dir="rtl"] .hero__grid,
+html[dir="rtl"] .hero__actions,
+html[dir="rtl"] .product-intro__offer,
+html[dir="rtl"] .split,
+html[dir="rtl"] .order-grid,
+html[dir="rtl"] .footer-links,
+html[dir="rtl"] .mobile-sticky {
+  direction: rtl;
+}
+
+html[dir="rtl"] main,
+html[dir="rtl"] .announcement,
+html[dir="rtl"] .site-header,
+html[dir="rtl"] .site-footer {
+  direction: ltr;
+}
+
+@media (max-width: 760px) {
+  html[dir="rtl"] .container {
+    width: 100%;
+    max-width: 100%;
+    padding-inline: 12px;
+  }
+
+  html[dir="rtl"] .hero__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
